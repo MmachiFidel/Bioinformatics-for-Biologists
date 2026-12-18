@@ -1,0 +1,27 @@
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Large or downloaded archives
+*.zip
+*.tar
+*.gz
+
+# Course materials and reference datasets
+*.pdf
+*.fasta
+*.fa
+*.fna
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
